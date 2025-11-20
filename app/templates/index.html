@@ -335,6 +335,17 @@
         text-transform: uppercase;
         letter-spacing: 0.5px;
       }
+      th.sortable {
+        cursor: pointer;
+        user-select: none;
+      }
+
+      th .sort-indicator {
+        display: inline-block;
+        margin-left: 0.5rem;
+        font-size: 0.85rem;
+        opacity: 0.9;
+      }
 
       tbody tr {
         border-bottom: 1px solid var(--gray-200);
@@ -411,6 +422,81 @@
       .crop-link:hover {
         background: var(--gray-100);
         transform: translateX(2px);
+      }
+
+      .pagination-wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 2rem;
+        padding: 1rem;
+        background: var(--gray-50);
+        border-radius: 12px;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .pagination-info {
+        color: var(--gray-600);
+        font-size: 0.95rem;
+      }
+
+      .pagination {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .pagination-btn {
+        background: white;
+        border: 1px solid var(--gray-300);
+        color: var(--gray-700);
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 500;
+        transition: all 0.2s ease;
+      }
+
+      .pagination-btn:hover:not(:disabled) {
+        background: var(--primary);
+        color: white;
+        border-color: var(--primary);
+      }
+
+      .pagination-btn:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+
+      .pagination-numbers {
+        display: flex;
+        gap: 0.25rem;
+      }
+
+      .page-number {
+        min-width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: white;
+        border: 1px solid var(--gray-300);
+        color: var(--gray-700);
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 500;
+        transition: all 0.2s ease;
+      }
+
+      .page-number:hover {
+        background: var(--gray-100);
+      }
+
+      .page-number.active {
+        background: var(--primary);
+        color: white;
+        border-color: var(--primary);
       }
 
       @media (max-width: 768px) {
@@ -490,13 +576,23 @@
               <thead>
                 <tr>
                   <th>Crop ID</th>
-                  <th>Sản phẩm</th>
-                  <th>Độ tin cậy</th>
+                  <th class="sortable" id="th-confidence">Độ tin cậy <span class="sort-indicator" id="sort-indicator">↓</span></th>
                   <th>Xem chi tiết</th>
                 </tr>
               </thead>
               <tbody id="predictions"></tbody>
             </table>
+          </div>
+
+          <div class="pagination-wrapper" id="pagination-wrapper" style="display: none;">
+            <div class="pagination-info">
+              <span id="pagination-info">Hiển thị 1-10 của 0</span>
+            </div>
+            <div class="pagination">
+              <button id="prev-btn" class="pagination-btn" disabled>‹ Trước</button>
+              <div class="pagination-numbers" id="pagination-numbers"></div>
+              <button id="next-btn" class="pagination-btn">Sau ›</button>
+            </div>
           </div>
         </div>
       </div>
