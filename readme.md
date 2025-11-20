@@ -1,5 +1,4 @@
-
-
+# sgu-python-dct122c4-nhom7
 
 # Facings product identifier using YOLOv8 and image embeddings
 
@@ -183,5 +182,6 @@ https://github.com/MathMagicx/JupyterNotebooks/blob/master/ImageRecommenderResne
 [^2]: https://www.kaggle.com/datasets/thedatasith/sku110k-annotations
 [^3]: https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding
 
-#   s g u - p y t h o n - d c t 1 2 2 c 4 - n h o m 7  
+#   s g u - p y t h o n - d c t 1 2 2 c 4 - n h o m 7 
+ 
  
