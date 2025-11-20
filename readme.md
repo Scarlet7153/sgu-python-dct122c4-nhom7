@@ -1,6 +1,6 @@
 # sgu-python-dct122c4-nhom7
 
-# Facings product identifier using YOLOv8 and image embeddings
+## Facings product identifier using YOLOv8 and image embeddings
 
 This repository contains the implementation of a facings identifier using YOLOv8 and image embeddings. The goal of this project is to count the number of facings (product instances) of each product present on shelves in a retail store using computer vision techniques.
 
@@ -181,7 +181,3 @@ https://github.com/MathMagicx/JupyterNotebooks/blob/master/ImageRecommenderResne
 [^1]: https://github.com/ultralytics/ultralytics
 [^2]: https://www.kaggle.com/datasets/thedatasith/sku110k-annotations
 [^3]: https://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding
-
-#   s g u - p y t h o n - d c t 1 2 2 c 4 - n h o m 7 
- 
- 
